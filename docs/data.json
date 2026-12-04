@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:37:17.615010+00:00",
+  "generated_at": "2026-12-04T21:26:16.702894+00:00",
   "league_id": 1515310,
   "year": 2026,
   "current_week": 13,
@@ -2498,6 +2498,38 @@
       "week": 12,
       "player": "Chase Brown",
       "slot": "RB",
+      "points": 2.0
+    },
+    {
+      "team_id": 10,
+      "team": "Team Thunderpants",
+      "week": 13,
+      "player": "Travis Kelce",
+      "slot": "TE",
+      "points": 3.0
+    },
+    {
+      "team_id": 8,
+      "team": "Gruck Around and Find Out",
+      "week": 13,
+      "player": "Kyren Williams",
+      "slot": "RB",
+      "points": 1.0
+    },
+    {
+      "team_id": 9,
+      "team": "Goff Darnit",
+      "week": 13,
+      "player": "Emmett Johnson",
+      "slot": "RB",
+      "points": 3.0
+    },
+    {
+      "team_id": 9,
+      "team": "Goff Darnit",
+      "week": 13,
+      "player": "Colby Parkinson",
+      "slot": "TE",
       "points": 2.0
     }
   ]
