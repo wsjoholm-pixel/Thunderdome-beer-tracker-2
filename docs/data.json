@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T06:27:26.239014+00:00",
+  "generated_at": "2026-12-16T06:21:28.885070+00:00",
   "league_id": 1515310,
   "year": 2026,
-  "current_week": 14,
+  "current_week": 15,
   "teams": [
     {
       "id": 1,
@@ -776,6 +776,46 @@
       "team": "Team Smelliot",
       "week": 13,
       "player": "Alvin Kamara",
+      "slot": "RB/WR/TE"
+    },
+    {
+      "id": "6_14_4683062_WR",
+      "team_id": 6,
+      "team": "Team Smelliot",
+      "week": 14,
+      "player": "Xavier Worthy",
+      "slot": "WR"
+    },
+    {
+      "id": "10_14_-16009_D-ST",
+      "team_id": 10,
+      "team": "Team Thunderpants",
+      "week": 14,
+      "player": "Packers D/ST",
+      "slot": "D/ST"
+    },
+    {
+      "id": "7_14_4241478_WR",
+      "team_id": 7,
+      "team": "Team Autopilot",
+      "week": 14,
+      "player": "DeVonta Smith",
+      "slot": "WR"
+    },
+    {
+      "id": "1_14_4430539_TE",
+      "team_id": 1,
+      "team": "Fantasy Football Team",
+      "week": 14,
+      "player": "Brenton Strange",
+      "slot": "TE"
+    },
+    {
+      "id": "8_14_4682648_RB-WR-TE",
+      "team_id": 8,
+      "team": "Gruck Around and Find Out",
+      "week": 14,
+      "player": "Malachi Fields",
       "slot": "RB/WR/TE"
     }
   ],
@@ -2741,11 +2781,107 @@
       "points": 2.0
     },
     {
+      "team_id": 6,
+      "team": "Team Smelliot",
+      "week": 14,
+      "player": "Sam LaPorta",
+      "slot": "TE",
+      "points": 2.0
+    },
+    {
+      "team_id": 9,
+      "team": "Goff Darnit",
+      "week": 14,
+      "player": "Sione Vaki",
+      "slot": "RB/WR/TE",
+      "points": 3.0
+    },
+    {
+      "team_id": 10,
+      "team": "Team Thunderpants",
+      "week": 14,
+      "player": "Marvin Harrison Jr.",
+      "slot": "RB/WR/TE",
+      "points": 3.0
+    },
+    {
+      "team_id": 7,
+      "team": "Team Autopilot",
+      "week": 14,
+      "player": "Chig Okonkwo",
+      "slot": "TE",
+      "points": 1.0
+    },
+    {
+      "team_id": 1,
+      "team": "Fantasy Football Team",
+      "week": 14,
+      "player": "Broncos D/ST",
+      "slot": "D/ST",
+      "points": 3.0
+    },
+    {
+      "team_id": 1,
+      "team": "Fantasy Football Team",
+      "week": 14,
+      "player": "Chase McLaughlin",
+      "slot": "K",
+      "points": 3.0
+    },
+    {
+      "team_id": 11,
+      "team": "Dumpster Fire",
+      "week": 14,
+      "player": "Eagles D/ST",
+      "slot": "D/ST",
+      "points": 3.0
+    },
+    {
+      "team_id": 3,
+      "team": "Grit City Bridge Builders",
+      "week": 14,
+      "player": "Bears D/ST",
+      "slot": "D/ST",
+      "points": -1.0
+    },
+    {
+      "team_id": 3,
+      "team": "Grit City Bridge Builders",
+      "week": 14,
+      "player": "Josh Downs",
+      "slot": "RB/WR/TE",
+      "points": 1.0
+    },
+    {
       "team_id": 13,
       "team": "Team ThunderCats",
       "week": 14,
       "player": "Rhamondre Stevenson",
       "slot": "RB",
+      "points": 3.0
+    },
+    {
+      "team_id": 8,
+      "team": "Gruck Around and Find Out",
+      "week": 14,
+      "player": "Kyren Williams",
+      "slot": "RB",
+      "points": 3.0
+    },
+    {
+      "team_id": 8,
+      "team": "Gruck Around and Find Out",
+      "week": 14,
+      "player": "Dalton Kincaid",
+      "slot": "TE",
+      "points": 3.0
+    },
+    {
+      "team_id": 12,
+      "team": "Team ShowHome",
+      "week": 14,
+      "player": "Dalton Schultz",
+      "slot": "TE",
       "points": 3.0
     }
   ]
