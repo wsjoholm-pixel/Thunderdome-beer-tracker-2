@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:21:28.885070+00:00",
+  "generated_at": "2026-12-18T18:01:34.616810+00:00",
   "league_id": 1515310,
   "year": 2026,
   "current_week": 15,
@@ -817,6 +817,14 @@
       "week": 14,
       "player": "Malachi Fields",
       "slot": "RB/WR/TE"
+    },
+    {
+      "id": "12_15_4362081_K",
+      "team_id": 12,
+      "team": "Team ShowHome",
+      "week": 15,
+      "player": "Cameron Dicker",
+      "slot": "K"
     }
   ],
   "close_calls": [
