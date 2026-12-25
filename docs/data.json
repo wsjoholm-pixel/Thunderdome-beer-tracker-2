@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:49:59.078482+00:00",
+  "generated_at": "2026-12-25T19:15:20.323341+00:00",
   "league_id": 1515310,
   "year": 2026,
   "current_week": 16,
@@ -857,6 +857,30 @@
       "week": 15,
       "player": "Cameron Dicker",
       "slot": "K"
+    },
+    {
+      "id": "11_16_4258173_WR",
+      "team_id": 11,
+      "team": "Dumpster Fire",
+      "week": 16,
+      "player": "Nico Collins",
+      "slot": "WR"
+    },
+    {
+      "id": "12_16_3929630_RB",
+      "team_id": 12,
+      "team": "Team ShowHome",
+      "week": 16,
+      "player": "Saquon Barkley",
+      "slot": "RB"
+    },
+    {
+      "id": "12_16_3117256_TE",
+      "team_id": 12,
+      "team": "Team ShowHome",
+      "week": 16,
+      "player": "Dalton Schultz",
+      "slot": "TE"
     }
   ],
   "close_calls": [
